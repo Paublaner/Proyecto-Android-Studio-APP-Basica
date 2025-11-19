@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">U2S1</string>
+    <string name="cargar">CARGAR</string>
+    <string name="conexion">CONEXION</string>
+    <string name="guardar">GUARDAR</string>
+    <string name="sensor">SENSOR</string>
+</resources>
